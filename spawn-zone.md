@@ -1,4 +1,4 @@
-# Scripts de spawns de zone de tanin69
+# Scripts de spawns de zone
 
 ## Qu'est-ce que c'est
 

@@ -324,10 +324,8 @@ Vous appellerez ensuite ces scripts via le fichier ```initServer.sqf``` :
 
 ```
 //Spawn des hostiles
-[] spawn {
-    execVM "spawnQG.sqf";
-    execVM "spawnVillage.sqf";
-};
+execVM "spawnQG.sqf";
+execVM "spawnVillage.sqf";
 ```
 **Attention** ! Si vous utilisez des tableaux pour déclarer vos groupes comme (très fortement suggéré) dans le point précédent, pensez à lancer les scripts de spawn *après* la déclaration des groupes...
 

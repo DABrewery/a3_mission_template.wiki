@@ -12,7 +12,7 @@
 * `/functions/logistic/misc/fn_probaChallenge` : throws a challenge repeatedly until success or end of parametered duration
 * `/functions/logistic/misc/fn_searchLight.sqf` : order a unit to use a searchLight to scan a zone until enemy detection
 * `/functions/logistic/spawn_zone/fn_spawnFixedWeapons.sqf`: spawn a fixed weapon with probability and allow nearby units to use the weapon if it is not used
-* `/functions/logistic/spawn_zone/fn_spawnGarnisons.sqf` : spawn units that garnison in a zone marker. Dependencies : Lucy (GdC_Lib)
+* `/functions/logistic/spawn_zone/fn_spawnGarnisons.sqf` : spawn units that garrison in a zone marker. Dependencies : Lucy (GdC_Lib)
 and CBA
 * `/functions/logistic/spawn_zone/fn_spawnMechInfantery.sqf` : spawn a group of infantery and its infantery fighting vehicle, load the infantery and transport it to a marker, unload the infantery and make it attack a position in coordination with its IFV. Dependencies : Lucy
 * `/functions/logistic/spawn_zone/fn_spawnRdMPatrols.sqf` : spawn random patrols in a zone marker. Dependencies : Lucy and Pluto (GdC_Lib)

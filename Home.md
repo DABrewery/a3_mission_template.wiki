@@ -4,6 +4,10 @@
 1. Copy the /functions directory and CfgFunctions.hpp to your mission root folder
 2. Call the needed function in your scripts, init files, init attribute of Eden, etc. with `[arg]int_fnc_functionName`
 
+OR
+
+Click on the button *Use this template* on the code main page of this repository
+
 ## List of functions
 * `/functions/fleeing/fn_doFleeing.sqf`and `fn_fleeing.sqf` : written by [GIE] Gavin "Morbakos" Sertix, force some units to flee the fight under certain conditions
 * `/functions/logistic/fn_cargoVehicle.sqf` : helper to load the cargo of an existing vehicle
